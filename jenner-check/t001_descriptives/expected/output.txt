@@ -1,0 +1,378 @@
+                                                      Descriptives
+
+                                                  The MEANS Procedure
+
+ Variable         Minimum   Lower Quartile          Median   Upper Quartile         Maximum        Std Dev
+ ---------------------------------------------------------------------------------------------------------
+ age           34.0000000       46.0000000      54.0000000       59.0000000      71.0000000      9.4055498
+ trtbps        94.0000000      114.0000000     123.5000000      140.0000000     160.0000000     16.7366691
+ chol         131.0000000      210.0000000     243.5000000      276.0000000     325.0000000     46.8568865
+ thalachh      96.0000000      125.0000000     142.5000000      161.0000000     192.0000000     25.9305882
+ oldpeak        0.0000000        0.2000000       1.0000000        2.2000000       4.4000000      1.2352532
+ ---------------------------------------------------------------------------------------------------------
+
+                                               Histogram W/ normal curve
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+N                                 30    Sum Weights                       30
+Mean                       53.466667    Sum Observations         1604.000000
+Std Deviation               9.405550    Variance                   88.464368
+Skewness                   -0.220537    Kurtosis                   -0.135933
+Uncorrected SS          88326.000000    Corrected SS             2565.466667
+Coeff Variation            17.591427    Std Error Mean              1.717211
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      53.466667  Std Deviation   9.405550
+Median    54.000000  Variance       88.464368
+Mode      57.000000  Range          37.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      34.000000
+1%          34.000000
+5%          34.000000
+10%         42.000000
+25% Q1      46.000000
+50% Median  54.000000
+75% Q3      59.000000
+90%         66.000000
+95%         70.000000
+99%         71.000000
+100% Max    71.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+34.000000        13  62.000000         5
+34.000000        16  64.000000        24
+41.000000        20  68.000000        29
+43.000000        12  70.000000         3
+43.000000        25  71.000000        11
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.975810861  0.706614529
+Kolmogorov-Smirnov  0.096561845  0.917081017
+Anderson-Darling    0.244577724      0.15
+Cramer-von Mises    0.037730061  0.947193419
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  31.13577    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  trtbps
+
+                                                        Moments
+
+N                                 30    Sum Weights                       30
+Mean                      126.433333    Sum Observations         3793.000000
+Std Deviation              16.736669    Variance                  280.116092
+Skewness                   -0.018029    Kurtosis                   -0.811069
+Uncorrected SS         487685.000000    Corrected SS             8123.366667
+Coeff Variation            13.237545    Std Error Mean              3.055684
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      126.433333  Std Deviation   16.736669
+Median    123.500000  Variance       280.116092
+Mode      110.000000  Range           66.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       94.000000
+1%           94.000000
+5%          100.000000
+10%         105.000000
+25% Q1      114.000000
+50% Median  123.500000
+75% Q3      140.000000
+90%         146.500000
+95%         150.000000
+99%         160.000000
+100% Max    160.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+ 94.000000        14  145.000000         3
+100.000000         6  145.000000        23
+100.000000        17  148.000000         4
+110.000000        18  150.000000        22
+110.000000        19  160.000000         8
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.970545035  0.554194851
+Kolmogorov-Smirnov  0.121914465  0.718803673
+Anderson-Darling    0.396530199      0.15
+Cramer-von Mises    0.072434335  0.740423854
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  41.37645    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  chol
+
+                                                        Moments
+
+N                                 30    Sum Weights                       30
+Mean                      240.133333    Sum Observations         7204.000000
+Std Deviation              46.856887    Variance                 2195.567816
+Skewness                   -0.294976    Kurtosis                   -0.065355
+Uncorrected SS        1793592.000000    Corrected SS            63671.466667
+Coeff Variation            19.512862    Std Error Mean              8.554858
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      240.133333  Std Deviation    46.856887
+Median    243.500000  Variance       2195.567816
+Mode      203.000000  Range           194.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      131.000000
+1%          131.000000
+5%          149.000000
+10%         183.500000
+25% Q1      210.000000
+50% Median  243.500000
+75% Q3      276.000000
+90%         298.500000
+95%         318.000000
+99%         325.000000
+100% Max    325.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+131.000000        30  289.000000         8
+149.000000        11  294.000000         5
+174.000000         3  303.000000        25
+193.000000        29  318.000000         7
+203.000000         2  325.000000        15
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.98239304  0.884978243
+Kolmogorov-Smirnov  0.080705923  0.980865602
+Anderson-Darling    0.176574998      0.15
+Cramer-von Mises    0.02421157  0.992143006
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  28.06982    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  thalachh
+
+                                                        Moments
+
+N                                 30    Sum Weights                       30
+Mean                      144.133333    Sum Observations         4324.000000
+Std Deviation              25.930588    Variance                  672.395402
+Skewness                    0.263543    Kurtosis                   -0.720289
+Uncorrected SS         642732.000000    Corrected SS            19499.466667
+Coeff Variation            17.990695    Std Error Mean              4.734256
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      144.133333  Std Deviation   25.930588
+Median    142.500000  Variance       672.395402
+Mode      125.000000  Range           96.000000
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       96.000000
+1%           96.000000
+5%          106.000000
+10%         113.500000
+25% Q1      125.000000
+50% Median  142.500000
+75% Q3      161.000000
+90%         181.500000
+95%         192.000000
+99%         192.000000
+100% Max    192.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+ 96.000000        24  180.000000        21
+106.000000         5  181.000000        25
+112.000000        22  182.000000        26
+115.000000        30  192.000000        13
+116.000000        10  192.000000        16
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.967232037  0.466477224
+Kolmogorov-Smirnov  0.120002143  0.736199651
+Anderson-Darling    0.336326927      0.15
+Cramer-von Mises    0.052991777  0.861564951
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  30.44477    Pr > |t|    <.0001
+                                    Sign           M        15    Pr >= |M|   <.0001
+                                    Signed Rank    S     232.5    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  oldpeak
+
+                                                        Moments
+
+N                                 30    Sum Weights                       30
+Mean                        1.296667    Sum Observations           38.900000
+Std Deviation               1.235253    Variance                    1.525851
+Skewness                    0.851691    Kurtosis                   -0.195138
+Uncorrected SS             94.690000    Corrected SS               44.249667
+Coeff Variation            95.263746    Std Error Mean              0.225525
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.296667  Std Deviation  1.235253
+Median    1.000000  Variance       1.525851
+Mode      0.000000  Range          4.400000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.200000
+50% Median  1.000000
+75% Q3      2.200000
+90%         3.150000
+95%         3.400000
+99%         4.400000
+100% Max    4.400000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         4  2.800000        23
+0.000000        14  3.100000         2
+0.000000        19  3.200000        10
+0.000000        20  3.400000        29
+0.000000        21  4.400000         7
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.88848194  0.004441423
+Kolmogorov-Smirnov  0.19785468  0.166592962
+Anderson-Darling    1.140769468    0.0001
+Cramer-von Mises    0.190406067  0.287761214
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.749538    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+

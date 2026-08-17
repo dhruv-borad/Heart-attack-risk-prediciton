@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T22:15:00Z",
+  "_captured_run_id": "r_ec79e482191a40ae8b2ef1befe672279",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote heart (30 rows, 14 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
