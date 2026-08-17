@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_descriptives",
+  "source_file": "DSC 323_423 final project.sas",
+  "source_blob_sha": "d14c6174d4c7cb6704ae06a4264f4ba0fc1a5663",
+  "source_commit": "0edbf8ddfe77f44560846e01973c251b7988b511",
+  "notes": "PROC MEANS + PROC UNIVARIATE descriptives on age/trtbps/chol/thalachh/oldpeak, taken from the script's 'Descriptives' and 'Histogram' sections. The original proc import of the repo's individual-level heart.csv was replaced with an inline DATALINES sample (30 rows) matching the same 14-column schema and realistic value ranges, since heart.csv contains patient-level clinical records and the runner uploads no data files."
+}

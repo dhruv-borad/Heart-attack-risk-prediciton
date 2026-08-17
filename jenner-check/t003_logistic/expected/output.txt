@@ -1,0 +1,73 @@
+                                                      Fianl model
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.HEART      
+Response Variable          output          
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        30
+Number of Observations Used        30
+
+            Response Profile            
+   Probability modeled is output='1'    
+
+Ordered Value  output    Total Frequency
+-------------  --------  ---------------
+            1  0                      19
+            2  1                      11
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          25.716
+-2 Log L      7.716
+SC           38.327
+
+                            Analysis of Maximum Likelihood Estimates                             
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq  Standardized Estimate
+---------  --------  --------  --------------  ---------------  ----------  ---------------------
+Intercept         1    4.7439          8.0238           0.3496      0.5544                      .
+thalachh          1    0.0356          0.0396           0.8085      0.3686                 0.5089
+cp                1    0.5493          0.8011           0.4701      0.4929                 0.2475
+caa               1   -0.5240          0.6623           0.6259      0.4289                -0.3226
+sex               1   -2.4782          1.9531           1.6100      0.2045                -0.5878
+slp               1    1.2524          1.3385           0.8755      0.3494                 0.4587
+exng              1    0.4953          1.4601           0.1151      0.7345                 0.1361
+thall             1   -2.1043          0.9578           4.8272      0.0280                -0.7827
+trtbps            1   -0.0414          0.0438           0.8958      0.3439                -0.3822
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+thalachh           1.036         0.959         1.120
+cp                 1.732         0.360         8.326
+caa                0.592         0.162         2.169
+sex                0.084         0.002         3.857
+slp                3.499         0.254        48.215
+exng               1.641         0.094        28.703
+thall              0.122         0.019         0.797
+trtbps             0.959         0.881         1.045
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant     100.0  Somers' D     1.000
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             0.0  Tau-a         0.480
+Pairs                    209  c             1.000
+

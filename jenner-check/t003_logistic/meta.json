@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_logistic",
+  "source_file": "DSC 323_423 final project.sas",
+  "source_blob_sha": "d14c6174d4c7cb6704ae06a4264f4ba0fc1a5663",
+  "source_commit": "0edbf8ddfe77f44560846e01973c251b7988b511",
+  "notes": "PROC LOGISTIC of output on the eight predictors the script's stepwise/forward/backward selection converged on (thalachh, cp, caa, sex, slp, exng, thall, trtbps), taken from the script's 'Fianl model' [sic] section. The original proc import of the repo's individual-level heart.csv was replaced with an inline DATALINES sample (30 rows) matching the same 14-column schema and realistic value ranges, since heart.csv contains patient-level clinical records and the runner uploads no data files."
+}
